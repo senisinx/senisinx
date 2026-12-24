@@ -24,9 +24,7 @@
 
 <br>
 
-<a href="https://fogforge.app"><img align="right" width="400" src="assets/fog-comic.gif" alt="Comic: a survivor is lost in the fog, Fog Scout brings the map, a hooded figure says hello in Russian and Fog Translate translates it"></a>
-
-<br>
+<a href="https://fogforge.app"><img align="right" width="400" vspace="14" src="assets/fog-comic.gif" alt="Comic: a survivor is lost in the fog, Fog Scout brings the map, a hooded figure says hello in Russian and Fog Translate translates it"></a>
 
 - 🔭 I'm currently working on **a note-taking app**
 
