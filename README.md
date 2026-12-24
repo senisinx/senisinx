@@ -19,7 +19,7 @@
 </p>
 
 <p align="center">
-  Next up is a note-taking app. I'm learning Python and Rust along the way.<br>
+  Next up is a note-taking app.<br>
   You can find me on Discord as <a href="https://discord.com/users/1179512486270095392">senisin</a>.
 </p>
 
