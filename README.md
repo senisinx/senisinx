@@ -6,7 +6,7 @@
 
 <h1 align="center">Hi 👋, I'm Senisin</h1>
 <h3 align="center">I build desktop apps for Windows</h3>
-<p align="center">Right now that's mostly free tools for Dead by Daylight. Besides that I do PL/SQL and Avaloq Script.</p>
+<p align="center">So far that's mostly free tools for Dead by Daylight. Besides that I do PL/SQL and Avaloq Script.</p>
 
 <p align="center">
   <img src="assets/logos/python.gif" alt="Python" title="Python" height="50">&nbsp;&nbsp;
@@ -20,14 +20,17 @@
   <img src="assets/logos/css.gif" alt="CSS" title="CSS" height="50">&nbsp;&nbsp;
   <img src="assets/logos/mysql.gif" alt="MySQL" title="MySQL" height="50">&nbsp;&nbsp;
   <img src="assets/logos/plsql.gif" alt="PL/SQL" title="PL/SQL" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/git.gif" alt="Git" title="Git" height="50">&nbsp;&nbsp;
 </p>
 
 <br>
 
 <a href="https://fogforge.app"><img align="right" width="400" src="assets/fog-comic.gif" alt="Comic: a survivor is lost in the fog, Fog Scout brings the map, a hooded figure says hello in Russian and Fog Translate translates it"></a>
 
-- 🔭 I'm currently working on [**Fog Forge**](https://fogforge.app)
+<br>
+
+- 🔭 I'm currently working on **a note-taking app**
+
+- 🔨 I made [**Fog Forge**](https://fogforge.app), free tools for Dead by Daylight
 
 - 🗺️ [**Fog Scout**](https://github.com/senisinx/fog-scout) detects the map and shows clock callouts
 
