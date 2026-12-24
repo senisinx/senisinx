@@ -5,7 +5,11 @@
 <h3 align="center">Hi 👋, I'm Senisin</h3>
 
 <p align="center">
-  <b>Avaloq &amp; PL/SQL developer</b>, <a href="https://www.avaloq.com/services/academy/certification">ACCP certified</a>.<br>
+  <b>Avaloq &amp; PL/SQL developer</b><br>
+  🏅 <a href="https://www.avaloq.com/services/academy/certification"><b>Avaloq Certified Customization Professional (ACCP)</b></a>
+</p>
+
+<p align="center">
   I also make two free tools for Dead by Daylight:
 </p>
 
