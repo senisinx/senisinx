@@ -47,8 +47,5 @@
   <img src="assets/logos/javascript.gif" alt="JavaScript" title="JavaScript" height="64">
   <img src="assets/logos/html.gif" alt="HTML" title="HTML" height="64">
   <img src="assets/logos/css.gif" alt="CSS" title="CSS" height="64">
-  <img src="assets/logos/mysql.gif" alt="MySQL" title="MySQL" height="64">
+  <img src="assets/logos/mysql.gif" alt="MySQL" title="MySQL" height="64"><img src="https://komarev.com/ghpvc/?username=senisinx" width="0" height="0" alt="">
 </p>
-
-<br>
-<img src="https://komarev.com/ghpvc/?username=senisinx" width="1" height="1" alt="">
