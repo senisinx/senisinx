@@ -6,8 +6,6 @@
 
 <h1 align="center">Hi 👋, I'm Senisin</h1>
 <h3 align="center">I build desktop apps for Windows</h3>
-<p align="center">So far that's mostly free tools for Dead by Daylight. Besides that I do PL/SQL and Avaloq Script.</p>
-
 <p align="center">
   <img src="assets/logos/python.gif" alt="Python" title="Python" height="50">&nbsp;&nbsp;
   <img src="assets/logos/rust.gif" alt="Rust" title="Rust" height="50">&nbsp;&nbsp;
@@ -26,19 +24,13 @@
 
 <a href="https://fogforge.app"><img align="right" width="400" src="assets/fog-comic.gif" alt="Comic: a survivor is lost in the fog, Fog Scout brings the map, a hooded figure says hello in Russian and Fog Translate translates it"></a>&nbsp;
 
-- 🔭 I'm currently working on **a note-taking app**
+**Avaloq & PL/SQL developer**, [ACCP certified](https://www.avaloq.com/services/academy/certification).
 
-- 🔨 I made [**Fog Forge**](https://fogforge.app), free tools for Dead by Daylight
+I also make two free tools for Dead by Daylight. [**Fog Scout**](https://github.com/senisinx/fog-scout) knows which map you're on, [**Fog Translate**](https://github.com/senisinx/fog-translate) tells you what the chat is saying. Both live at [fogforge.app](https://fogforge.app).
 
-- 🗺️ [**Fog Scout**](https://github.com/senisinx/fog-scout) detects the map and shows clock callouts
+Next up is a note-taking app. I'm learning Python and Rust along the way.
 
-- 🌍 [**Fog Translate**](https://github.com/senisinx/fog-translate) translates the in-game chat
-
-- 🏦 [Avaloq Certified Customization Professional](https://www.avaloq.com/services/academy/certification)
-
-- 🌱 I'm currently learning **Python and Rust**
-
-- 📫 Discord: [senisin](https://discord.com/users/1179512486270095392)
+You can find me on Discord as [senisin](https://discord.com/users/1179512486270095392).
 
 <br clear="both">
 
