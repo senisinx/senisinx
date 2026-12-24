@@ -2,11 +2,11 @@
   <img src="banner.svg" width="100%" alt="Senisin – Desktop apps for Windows, from note-taking to game overlays">
 </p>
 
-<h3 align="center">Hi 👋, I'm Senisin</h3>
+<h3 align="center">Hi, I'm Senisin 👋</h3>
 
 <p align="center">
   <b>Avaloq &amp; PL/SQL developer</b><br>
-  🏅 <a href="https://www.avaloq.com/services/academy/certification"><b>Avaloq Certified Customization Professional (ACCP)</b></a>
+  <a href="https://www.avaloq.com/services/academy/certification"><img src="assets/links/accp.svg" alt="Avaloq Certified Customization Professional (ACCP)"></a>
 </p>
 
 <p align="center">
@@ -18,13 +18,18 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/senisinx/fog-scout"><b>Fog Scout</b></a> knows which map you're on.<br>
-  <a href="https://github.com/senisinx/fog-translate"><b>Fog Translate</b></a> tells you what the chat is saying.
+  <a href="https://github.com/senisinx/fog-scout"><img src="assets/links/fog-scout.svg" alt="Fog Scout"></a><br>
+  Knows which map you're on.
 </p>
 
 <p align="center">
-  Next up is a note-taking app.<br>
-  You can find me on Discord as <a href="https://discord.com/users/1179512486270095392">senisin</a>.
+  <a href="https://github.com/senisinx/fog-translate"><img src="assets/links/fog-translate.svg" alt="Fog Translate"></a><br>
+  Tells you what the chat is saying.
+</p>
+
+<p align="center">
+  Next up: a note-taking app.<br>
+  <a href="https://discord.com/users/1179512486270095392"><img src="assets/links/discord.svg" alt="senisin on Discord"></a>
 </p>
 
 <br>
@@ -47,4 +52,4 @@
 
 <br>
 
-<p align="center"><sub>Fog Forge is unofficial and not affiliated with Behaviour Interactive. Some animated logos: <a href="https://github.com/Anmol-Baranwal/Cool-GIFs-For-GitHub">Anmol Baranwal</a> (MIT)</sub></p>
+<p align="center"><sub>Fog Forge is unofficial and not affiliated with Behaviour Interactive. Some animated logos: Anmol Baranwal (MIT)</sub></p>
