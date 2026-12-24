@@ -8,8 +8,12 @@ Building desktop apps for Windows, from note-taking to game overlays.
 
 ### 🚀 Projects
 
-**[FogForge](https://fogforge.app)**
+**[FogForge](https://fogforge.app)**<br>
+Dead by Daylight tools for Windows: map callouts, round timer, stats and chat translation
 
+---
+
+### 🛠️ Tech
 ---
 
 ### 🛠️ Tech
