@@ -24,7 +24,7 @@
 
 <br>
 
-<a href="https://fogforge.app"><img align="right" width="400" src="assets/fog-comic.gif" alt="Comic: a survivor is lost in the fog, Fog Scout brings the map, a hooded figure says hello in Russian and Fog Translate translates it"></a>
+<a href="https://fogforge.app"><img align="right" width="400" src="assets/fog-comic.gif" alt="Comic: a survivor is lost in the fog, Fog Scout brings the map, a hooded figure says hello in Russian and Fog Translate translates it"></a>&nbsp;
 
 - 🔭 I'm currently working on **a note-taking app**
 
@@ -38,12 +38,9 @@
 
 - 🌱 I'm currently learning **Python and Rust**
 
-<br clear="both">
+- 📫 Discord: [senisin](https://discord.com/users/1179512486270095392)
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-  <a href="https://discord.com/users/1179512486270095392"><img src="assets/logos/discord.gif" alt="Discord: senisin" title="senisin" height="50"></a>
-</p>
+<br clear="both">
 
 <h3 align="left">Languages and Tools:</h3>
 
