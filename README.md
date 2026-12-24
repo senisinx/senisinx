@@ -35,7 +35,9 @@
 
 - 🏦 [Avaloq Certified Customization Professional](https://www.avaloq.com/services/academy/certification)
 
-- 💬 Ask me about **PL/SQL, Avaloq Script, Python and Rust**
+- 🌱 I'm currently learning **Python and Rust**
+
+- 💬 Ask me about **PL/SQL and Avaloq Script**
 
 <br clear="both">
 
