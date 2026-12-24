@@ -1,8 +1,6 @@
-<div align="center">
-
-<img src="banner.svg" width="100%" alt="Senisin – Desktop apps for Windows, from note-taking to game overlays">
-
-<br>
+<p align="center">
+  <img src="banner.svg" width="100%" alt="Senisin – Desktop apps for Windows, from note-taking to game overlays">
+</p>
 
 <table align="center">
   <tr>
@@ -19,19 +17,23 @@
   </tr>
 </table>
 
-<br>
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com/?font=Rajdhani&weight=700&size=30&duration=1&pause=1000&repeat=false&color=EAA25D&center=true&vCenter=true&width=100&height=40&lines=Tech" alt="Tech">
+</p>
 
-<img src="https://readme-typing-svg.demolab.com/?font=Rajdhani&weight=700&size=30&duration=1&pause=1000&repeat=false&color=EAA25D&center=true&vCenter=true&width=100&height=40&lines=Tech" alt="Tech">
+<p align="center">
+  <img src="https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSIzLjUiLz48cGF0aCBkPSJNMyA3LjVjMiAzIDE2IDMgMTggMFYxMmMtMiAzLjUwMC0xNiAzLjUwMC0xOCAwek0zIDE0YzIgMyAxNiAzIDE4IDB2NWMtMiA0LTE2IDQtMTggMHoiLz48L3N2Zz4%3D" alt="PL/SQL">
+  <a href="https://www.avaloq.com"><img src="https://img.shields.io/badge/Avaloq_Script-1F3A5F?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDFMMSA3djJoMjJWN3pNNCAxMWgzdjdINHpNMTAuNTAwIDExaDN2N2gtM3pNMTcgMTFoM3Y3aC0zek0yIDIwaDIwdjNIMnoiLz48L3N2Zz4%3D" alt="Avaloq Script"></a>
+</p>
 
-<img src="https://img.shields.io/badge/PL%2FSQL-C74634?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPGVsbGlwc2UgY3g9IjEyIiBjeT0iNSIgcng9IjkiIHJ5PSIzLjUiLz48cGF0aCBkPSJNMyA3LjVjMiAzIDE2IDMgMTggMFYxMmMtMiAzLjUwMC0xNiAzLjUwMC0xOCAwek0zIDE0YzIgMyAxNiAzIDE4IDB2NWMtMiA0LTE2IDQtMTggMHoiLz48L3N2Zz4%3D" alt="PL/SQL">
-<a href="https://www.avaloq.com"><img src="https://img.shields.io/badge/Avaloq_Script-1F3A5F?style=for-the-badge&logo=data:image/svg%2Bxml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCIgZmlsbD0iI2ZmZiI%2BPHBhdGggZD0iTTEyIDFMMSA3djJoMjJWN3pNNCAxMWgzdjdINHpNMTAuNTAwIDExaDN2N2gtM3pNMTcgMTFoM3Y3aC0zek0yIDIwaDIwdjNIMnoiLz48L3N2Zz4%3D" alt="Avaloq Script"></a>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=py,ts,js,rust,cs,html,css,mysql" alt="Python, TypeScript, JavaScript, Rust, C#, HTML, CSS, MySQL">
+</p>
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,rust,cs,html,css,mysql" alt="Python, TypeScript, JavaScript, Rust, C#, HTML, CSS, MySQL">
+<p align="center">
+  <a href="https://www.avaloq.com/services/academy/certification"><img src="https://readme-typing-svg.demolab.com/?font=Rajdhani&weight=600&size=22&duration=1&pause=1000&repeat=false&color=EAA25D&center=true&vCenter=true&width=480&height=32&lines=Avaloq+Certified+Customization+Professional+%28ACCP%29" alt="Avaloq Certified Customization Professional (ACCP)"></a>
+</p>
 
-<a href="https://www.avaloq.com/services/academy/certification"><img src="https://readme-typing-svg.demolab.com/?font=Rajdhani&weight=600&size=22&duration=1&pause=1000&repeat=false&color=EAA25D&center=true&vCenter=true&width=480&height=32&lines=Avaloq+Certified+Customization+Professional+%28ACCP%29" alt="Avaloq Certified Customization Professional (ACCP)"></a>
-
-<br>
-
-<a href="https://discord.com/users/1179512486270095392"><img src="https://img.shields.io/badge/Discord-senisin-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: senisin"></a>
-
-</div>
+<p align="center">
+  <a href="https://discord.com/users/1179512486270095392"><img src="https://img.shields.io/badge/Discord-senisin-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord: senisin"></a>
+</p>
