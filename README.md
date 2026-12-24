@@ -52,4 +52,4 @@
 
 <br>
 
-<p align="center"><sub>Fog Forge is unofficial and not affiliated with Behaviour Interactive.</sub></p>
+![Profilaufrufe](https://komarev.com/ghpvc/?username=senisinx)
