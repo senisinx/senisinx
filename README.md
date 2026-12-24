@@ -40,16 +40,16 @@
 </p>
 
 <p align="center">
-  <img src="assets/logos/python.gif" alt="Python" title="Python" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/rust.gif" alt="Rust" title="Rust" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/csharp.gif" alt="C#" title="C#" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/typescript.gif" alt="TypeScript" title="TypeScript" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/javascript.gif" alt="JavaScript" title="JavaScript" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/html.gif" alt="HTML" title="HTML" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/css.gif" alt="CSS" title="CSS" height="50">&nbsp;&nbsp;
-  <img src="assets/logos/mysql.gif" alt="MySQL" title="MySQL" height="50">
+  <img src="assets/logos/python.gif" alt="Python" title="Python" height="64">
+  <img src="assets/logos/rust.gif" alt="Rust" title="Rust" height="64">
+  <img src="assets/logos/csharp.gif" alt="C#" title="C#" height="64">
+  <img src="assets/logos/typescript.gif" alt="TypeScript" title="TypeScript" height="64">
+  <img src="assets/logos/javascript.gif" alt="JavaScript" title="JavaScript" height="64">
+  <img src="assets/logos/html.gif" alt="HTML" title="HTML" height="64">
+  <img src="assets/logos/css.gif" alt="CSS" title="CSS" height="64">
+  <img src="assets/logos/mysql.gif" alt="MySQL" title="MySQL" height="64">
 </p>
 
 <br>
 
-<p align="center"><sub>Fog Forge is unofficial and not affiliated with Behaviour Interactive. Some animated logos: Anmol Baranwal (MIT)</sub></p>
+<p align="center"><sub>Fog Forge is unofficial and not affiliated with Behaviour Interactive.</sub></p>
