@@ -26,7 +26,9 @@ Free Dead by Daylight tools for Windows: map callouts, round timer, stats and ch
 
 ### 🎓 Certification
 
-[![Avaloq Certified](https://img.shields.io/badge/Avaloq-Certified-1F3A5F?style=for-the-badge)](https://www.avaloq.com)
+[![Avaloq ACCP](https://img.shields.io/badge/Avaloq-ACCP-1F3A5F?style=for-the-badge)](https://www.avaloq.com/services/academy/certification)
+
+Avaloq Certified Customization Professional
 
 ---
 
