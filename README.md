@@ -2,7 +2,7 @@
   <img src="banner.svg" width="100%" alt="Senisin – Desktop apps for Windows, from note-taking to game overlays">
 </p>
 
-<h3 align="center">Hi, I'm Senisin <img src="assets/cat-wave.svg" height="36" alt="A small black cat waving"></h3>
+<h3 align="center">Hi, I'm Senisin <img src="assets/cat-wave.svg" height="52" alt="A small black cat in a rhinestone top hat waving"></h3>
 
 <p align="center">
   <b>Avaloq &amp; PL/SQL developer</b><br>
