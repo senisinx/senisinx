@@ -1,16 +1,16 @@
 <p align="center">
-  <img src="banner.svg" width="100%" alt="Senisin – Desktop apps for Windows, from note-taking to game overlays">
+  <picture><source media="(prefers-color-scheme: light)" srcset="banner-light.svg"><img src="banner.svg" width="100%" alt="Senisin – Desktop apps for Windows, from note-taking to game overlays"></picture>
 </p>
 
-<h3 align="center">Hi, I'm Senisin <img src="assets/cat-wave.svg" height="44" alt="A small black anime cat with a traffic cone on its head, waving"></h3>
+<h3 align="center">Hi, I'm Senisin <img src="assets/cat-wave.svg" height="52" alt="A small black anime cat with a traffic cone on its head, waving"></h3>
 
 <p align="center">
   <b>Avaloq &amp; PL/SQL developer</b><br>
-  <a href="https://www.avaloq.com/services/academy/certification"><img src="assets/links/accp.svg" alt="Avaloq Certified Customization Professional (ACCP)"></a>
+  <a href="https://www.avaloq.com/services/academy/certification"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/accp-light.svg"><img src="assets/links/accp.svg" alt="Avaloq Certified Customization Professional (ACCP)"></picture></a>
 </p>
 
 <p align="center">
-  I also make two free tools for Dead by Daylight:
+  I also build Windows apps, including two free tools for Dead by Daylight.
 </p>
 
 <p align="center">
@@ -18,38 +18,15 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/senisinx/fog-scout"><img src="assets/links/fog-scout.svg" alt="Fog Scout"></a><br>
-  Knows which map you're on.
+  <a href="https://github.com/senisinx/fog-scout"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-fog-scout-light.svg"><img width="400" src="assets/card-fog-scout.svg" alt="Fog Scout: detects your map in Dead by Daylight and shows its callouts. Free, for Windows. A black cat points at the map."></picture></a>
+  <a href="https://github.com/senisinx/fog-translate"><picture><source media="(prefers-color-scheme: light)" srcset="assets/card-fog-translate-light.svg"><img width="400" src="assets/card-fog-translate.svg" alt="Fog Translate: translates the in-game chat while you play, from any script. Free, for Windows. A cat says Meow, translated as Feed me."></picture></a>
+  <picture><source media="(prefers-color-scheme: light)" srcset="assets/card-inkvoria-light.svg"><img width="400" src="assets/card-inkvoria.svg" alt="Inkvoria: my note-taking app for Windows. In development. A black cat leans over the logo."></picture>
 </p>
 
 <p align="center">
-  <a href="https://github.com/senisinx/fog-translate"><img src="assets/links/fog-translate.svg" alt="Fog Translate"></a><br>
-  Tells you what the chat is saying.
+  <code>PL/SQL</code> &nbsp;<code>Avaloq Script</code> &nbsp;<code>Python</code> &nbsp;<code>Rust</code>
 </p>
 
 <p align="center">
-  <img src="assets/links/inkvoria.svg" alt="Inkvoria"><br>
-  Next up: my note-taking app.
-</p>
-
-<p align="center">
-  <a href="https://discord.com/users/1179512486270095392"><img src="assets/links/discord.svg" alt="senisin on Discord"></a>
-</p>
-
-<br>
-
-<p align="center">
-  <img src="assets/logos/plsql.gif" alt="PL/SQL" title="PL/SQL" height="110">&nbsp;&nbsp;
-  <a href="https://www.avaloq.com"><img src="assets/logos/avaloq.gif" alt="Avaloq Script" title="Avaloq Script" height="110"></a>
-</p>
-
-<p align="center">
-  <img src="assets/logos/python.gif" alt="Python" title="Python" height="64">
-  <img src="assets/logos/rust.gif" alt="Rust" title="Rust" height="64">
-  <img src="assets/logos/csharp.gif" alt="C#" title="C#" height="64">
-  <img src="assets/logos/typescript.gif" alt="TypeScript" title="TypeScript" height="64">
-  <img src="assets/logos/javascript.gif" alt="JavaScript" title="JavaScript" height="64">
-  <img src="assets/logos/html.gif" alt="HTML" title="HTML" height="64">
-  <img src="assets/logos/css.gif" alt="CSS" title="CSS" height="64">
-  <img src="assets/logos/mysql.gif" alt="MySQL" title="MySQL" height="64"><img src="https://komarev.com/ghpvc/?username=senisinx" width="0" height="0" alt="">
+  <a href="https://discord.com/users/1179512486270095392"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/discord-light.svg"><img src="assets/links/discord.svg" alt="senisin on Discord"></picture></a><img src="https://komarev.com/ghpvc/?username=senisinx" width="0" height="0" alt="">
 </p>
