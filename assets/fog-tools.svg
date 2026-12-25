@@ -44,7 +44,7 @@ text{font:700 20px "Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;tex
 .sm{animation-name:sm}.fl{animation-name:fl;opacity:0}
 @keyframes sm{0%,41%{opacity:0}43%,94%{opacity:1}96%,100%{opacity:0}}
 @keyframes fl{0%,41%{opacity:1}43%,94%{opacity:0}96%,100%{opacity:1}}
-.arm{transform-origin:31px 58px;animation-name:arm}
+.arm{transform-origin:32px 58px;animation-name:arm}
 @keyframes arm{0%,40%{transform:rotate(0)}46%{transform:rotate(-158deg)}50%{transform:rotate(-136deg)}54%{transform:rotate(-160deg)}58%{transform:rotate(-136deg)}62%{transform:rotate(-156deg)}69%,100%{transform:rotate(0)}}
 .l{stroke-dasharray:1 2;animation:6s -3s linear infinite both}
 .l1{animation-name:l1}.l2{animation-name:l2}.l3{animation-name:l3}
@@ -54,8 +54,9 @@ text{font:700 20px "Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;tex
 .pen{transform:translate(52px,60px);animation:pen 6s -3s linear infinite both}
 @keyframes pen{0%,2%{transform:translate(16px,28px)}14%{transform:translate(50px,28px)}18%{transform:translate(16px,45px)}36%{transform:translate(61px,45px)}41%,65%{transform:translate(58px,54px)}70%{transform:translate(16px,60px)}83%{transform:translate(52px,60px)}88%,92%{transform:translate(56px,58px)}98%,100%{transform:translate(16px,28px)}}
 .jig{animation:jig 6s -3s infinite both ease-in-out}
-@keyframes jig{0%,5%,9%,13%,19%,23%,27%,31%,35%,37%,71%,75%,79%,83%,100%{transform:none}3%,7%,11%,21%,25%,29%,33%,73%,77%,81%{transform:translateY(-2px)}16%,67%,95%{transform:translateY(-6px)}}
-@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+@keyframes jig{0%,5%,9%,13%,19%,23%,27%,31%,35%,37%,71%,75%,79%,83%,100%{transform:none}3%,7%,11%,21%,25%,29%,33%,73%,77%,81%{transform:translateY(-2px)}16%,67%,95%{transform:translateY(-3px)}}
+.still{display:none}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}.still{display:inline}.move{display:none}}
 </style>
 <defs>
 <linearGradient id="or" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f8b971"/><stop offset="1" stop-color="#dd8440"/></linearGradient>
@@ -66,6 +67,7 @@ text{font:700 20px "Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;tex
 <linearGradient id="fb" gradientUnits="userSpaceOnUse" x1="0" y1="68" x2="0" y2="84"><stop stop-color="#fff"/><stop offset="1" stop-color="#000"/></linearGradient>
 <mask id="b" maskUnits="userSpaceOnUse" x="-150" y="-60" width="300" height="155"><rect x="-150" y="-60" width="300" height="155" fill="url(#fb)"/></mask>
 <linearGradient id="pg" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#f7ecd9"/><stop offset="1" stop-color="#e3cfae"/></linearGradient>
+<path id="a" d="M-33 57Q-74.5 81.9 -61.0 35.4"><animate attributeName="d" dur="6s" begin="-3s" repeatCount="indefinite" calcMode="linear" keyTimes="0;0.02;0.14;0.18;0.36;0.41;0.65;0.7;0.83;0.88;0.92;0.98;1" values="M-33 57Q-73.1 40.5 -98.6 5.4;M-33 57Q-73.1 40.5 -98.6 5.4;M-33 57Q-78.3 47.7 -64.7 3.6;M-33 57Q-77.5 62.4 -97.7 22.3;M-33 57Q-81.0 58.8 -52.8 20.0;M-33 57Q-79.3 71.2 -55.3 29.1;M-33 57Q-79.3 71.2 -55.3 29.1;M-33 57Q-74.1 76.9 -96.9 37.3;M-33 57Q-74.5 81.9 -61.0 35.4;M-33 57Q-77.0 77.5 -57.1 33.2;M-33 57Q-77.0 77.5 -57.1 33.2;M-33 57Q-73.1 40.5 -98.6 5.4;M-33 57Q-73.1 40.5 -98.6 5.4"/></path><path id="as" d="M-33 57Q-74.5 81.9 -61.0 35.4"/>
 </defs>
 <circle class="em" cx="38" cy="132" r="1.6" style="animation-delay:-0s;animation-duration:5s"/><circle class="em" cx="74" cy="132" r="1.2" style="animation-delay:-2.2s;animation-duration:6s"/><circle class="em" cx="128" cy="132" r="1.7" style="animation-delay:-3.6s;animation-duration:5.5s"/><circle class="em" cx="176" cy="132" r="1.3" style="animation-delay:-1s;animation-duration:6.5s"/><circle class="em" cx="226" cy="132" r="1.5" style="animation-delay:-4.2s;animation-duration:5s"/><circle class="em" cx="282" cy="132" r="1.2" style="animation-delay:-2.8s;animation-duration:6s"/><circle class="em" cx="326" cy="132" r="1.6" style="animation-delay:-0.6s;animation-duration:5.6s"/><circle class="em" cx="372" cy="132" r="1.3" style="animation-delay:-1.7s;animation-duration:6.2s"/><circle class="em" cx="420" cy="132" r="1.5" style="animation-delay:-3.9s;animation-duration:5.3s"/><circle class="em" cx="468" cy="132" r="1.2" style="animation-delay:-2.4s;animation-duration:6.1s"/><circle class="em" cx="508" cy="132" r="1.5" style="animation-delay:-0.9s;animation-duration:5.7s"/>
 <g transform="translate(88 70)">
@@ -84,10 +86,9 @@ text{font:700 20px "Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;tex
 <g transform="translate(-130 -6) rotate(-3 39 42)"><rect width="80" height="92" rx="8" fill="#2f6b78"/><rect x="6" y="9" width="68" height="80" rx="3" fill="url(#pg)"/><rect x="26" y="-5" width="28" height="13" rx="4" fill="url(#or)"/>
 <g fill="none" stroke-linecap="round" stroke-linejoin="round"><path class="l l1" pathLength="1" d="M16 28H50" stroke="#e58a42" stroke-width="5"/>
 <path class="l l2" pathLength="1" d="M16 45q4.500-6 9 0t9 0t9 0t9 0t9 0" stroke="#5f7a83" stroke-width="3"/><path class="l l3" pathLength="1" d="M16 60q4.500-6 9 0t9 0t9 0t9 0" stroke="#5f7a83" stroke-width="3"/></g></g>
-<g mask="url(#b)"><g transform="translate(-130 -6) rotate(-3 39 42)"><g class="pen"><g class="jig"><g transform="rotate(38) scale(.85)"><path d="M-5.500-32H5.500V-54Q5.500-58 0-58T-5.500-54Z" fill="#3b8291"/><path d="M0 0Q-9-10-8-26H8Q9-10 0 0Z" fill="url(#st)"/><path d="M0-2V-13" stroke="#17232a" stroke-width="1.400"/><circle cy="-15" r="2.800" fill="#17232a"/><rect x="-8" y="-33" width="16" height="7.500" rx="2.500" fill="url(#or)"/></g>
-<path d="M27-14L98 13" stroke="#c4452f" stroke-width="17" stroke-linecap="round"/><circle cx="17" cy="-17" r="8.500" fill="#f3bd94"/></g></g></g>
+<g mask="url(#b)">
 <g class="bob">
-<g class="arm"><path d="M31 58V84" stroke="#c4452f" stroke-width="17" stroke-linecap="round"/><circle cx="31" cy="97" r="8.5" fill="#f3bd94"/></g>
+
 <path d="M-27 40Q-30 20 0 20T27 40L18 52H-18Z" fill="#a93a28"/>
 <path d="M-9 20H9V42H-9Z" fill="#dc9f76"/>
 <path d="M-46 100V66Q-46 44-22 38Q-14 50 0 50T22 38Q46 44 46 66V100Z" fill="url(#hd)"/>
@@ -100,6 +101,10 @@ text{font:700 20px "Segoe UI",system-ui,-apple-system,"Noto Sans",sans-serif;tex
 <g fill="#ea8f6c" opacity=".55"><circle cx="-18" cy="15" r="3.800"/><circle cx="18" cy="15" r="3.800"/></g>
 <path class="fl" d="M-4 19Q0 21 4 19" fill="none" stroke="#5d2c20" stroke-width="2.600" stroke-linecap="round"/>
 <path class="sm" d="M-8 16.500H8Q7 26 0 26T-8 16.500Z" fill="#6b2a20"/>
-</g></g></g>
+<g class="arm"><path d="M32 58V84" stroke="#a83626" stroke-width="19.500" stroke-linecap="round"/><path d="M32 58V84" stroke="#dd5c42" stroke-width="16.500" stroke-linecap="round"/><circle cx="32" cy="97" r="8.500" fill="#f3bd94"/></g></g>
+<g transform="translate(-130 -6) rotate(-3 39 42)"><g class="pen"><g class="jig"><g transform="rotate(38) scale(.85)"><path d="M-5.500-32H5.500V-54Q5.500-58 0-58T-5.500-54Z" fill="#3b8291"/><path d="M0 0Q-9-10-8-26H8Q9-10 0 0Z" fill="url(#st)"/><path d="M0-2V-13" stroke="#17232a" stroke-width="1.400"/><circle cy="-15" r="2.800" fill="#17232a"/><rect x="-8" y="-33" width="16" height="7.500" rx="2.500" fill="url(#or)"/></g></g></g></g>
+<g class="move" fill="none" stroke-linecap="round"><use href="#a" stroke="#a83626" stroke-width="19.500"/><use href="#a" stroke="#dd5c42" stroke-width="16.500"/></g><g class="still" fill="none" stroke-linecap="round"><use href="#as" stroke="#a83626" stroke-width="19.500"/><use href="#as" stroke="#dd5c42" stroke-width="16.500"/></g>
+<g transform="translate(-130 -6) rotate(-3 39 42)"><g class="pen"><g class="jig"><circle cx="17" cy="-17" r="8.500" fill="#f3bd94"/></g></g></g>
+</g></g>
 <g mask="url(#m)" fill="none" stroke-linecap="round"><path class="f1" d="M-120 136q30.0 -13 60.0 0t60.0 0q30.0 -13 60.0 0t60.0 0q30.0 -13 60.0 0t60.0 0q30.0 -13 60.0 0t60.0 0q30.0 -13 60.0 0t60.0 0q30.0 -13 60.0 0t60.0 0" stroke="#9db0b6" stroke-width="7"/><path class="f2" d="M-120 149q30.0 -9 60.0 0t60.0 0q30.0 -9 60.0 0t60.0 0q30.0 -9 60.0 0t60.0 0q30.0 -9 60.0 0t60.0 0q30.0 -9 60.0 0t60.0 0q30.0 -9 60.0 0t60.0 0" stroke="#6f8a92" stroke-width="5"/></g>
 </svg>
