@@ -28,7 +28,11 @@
 </p>
 
 <p align="center">
-  Next up: a note-taking app.<br>
+  <img src="assets/links/inkvoria.svg" alt="Inkvoria"><br>
+  Next up: my note-taking app.
+</p>
+
+<p align="center">
   <a href="https://discord.com/users/1179512486270095392"><img src="assets/links/discord.svg" alt="senisin on Discord"></a>
 </p>
 
