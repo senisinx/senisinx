@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 72 64" width="72" height="64" role="img" aria-label="A small cat waving">
+<style>
+.paw{transform-origin:49px 50px;animation:w 2.4s infinite ease-in-out}
+@keyframes w{0%,60%,100%{transform:rotate(0)}10%,30%,50%{transform:rotate(24deg)}20%,40%{transform:rotate(-10deg)}}
+.head{transform-origin:32px 46px;animation:h 2.4s infinite ease-in-out}
+@keyframes h{0%,65%,100%{transform:none}15%,50%{transform:rotate(-4deg)}}
+.eye{transform-box:fill-box;transform-origin:center;animation:b 4.8s infinite}
+@keyframes b{0%,72%,80%,100%{transform:none}76%{transform:scaleY(.1)}}
+.tail{transform-origin:16px 60px;animation:t 2.4s infinite ease-in-out}
+@keyframes t{50%{transform:rotate(-12deg)}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<path class="tail" d="M18 59Q5 60 6 47" fill="none" stroke="#d9823c" stroke-width="6" stroke-linecap="round"/>
+<path d="M15 64Q14 42 32 42T49 64Z" fill="#f2a65c"/><path d="M24 64Q24 50 32 50T40 64Z" fill="#fff1dd"/>
+<g class="paw"><path d="M46 55L57 34" stroke="#d9823c" stroke-width="12" stroke-linecap="round"/><path d="M46 55L57 34" stroke="#f2a65c" stroke-width="9.500" stroke-linecap="round"/><circle cx="58" cy="31" r="6.500" fill="#fff1dd" stroke="#d9823c" stroke-width="1.400"/><path d="M55.500 28.500V31M58.500 27.500V30.500M61 29V31.500" stroke="#e8907a" stroke-width="1.800" stroke-linecap="round"/></g>
+<g class="head"><path d="M11 24L12 5Q12.500 2 15 4L27 13ZM53 24L52 5Q51.500 2 49 4L37 13Z" fill="#f2a65c"/><path d="M15.500 16L16 9L22 14ZM48.500 16L48 9L42 14Z" fill="#e8907a"/>
+<ellipse cx="32" cy="28" rx="22.500" ry="19" fill="#f2a65c"/><path d="M32 9.500V17M25 10.500L26.500 16.500M39 10.500L37.500 16.500" stroke="#c96f2e" stroke-width="3" stroke-linecap="round"/>
+<ellipse cx="32" cy="36" rx="11.500" ry="8.500" fill="#fff1dd"/>
+<g class="eye"><ellipse cx="22" cy="27" rx="3.600" ry="4.600" fill="#1c2830"/><circle cx="23.300" cy="25.300" r="1.300" fill="#fff"/></g><g class="eye"><ellipse cx="42" cy="27" rx="3.600" ry="4.600" fill="#1c2830"/><circle cx="43.300" cy="25.300" r="1.300" fill="#fff"/></g>
+<path d="M29.500 32H34.500L32 35Z" fill="#d96a5a"/><path d="M27.500 37Q30 40 32 36.500Q34 40 36.500 37" fill="none" stroke="#5d3524" stroke-width="1.800" stroke-linecap="round"/></g>
+</svg>

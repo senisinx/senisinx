@@ -2,7 +2,7 @@
   <img src="banner.svg" width="100%" alt="Senisin – Desktop apps for Windows, from note-taking to game overlays">
 </p>
 
-<h3 align="center">Hi, I'm Senisin 👋</h3>
+<h3 align="center">Hi, I'm Senisin <img src="assets/cat-wave.svg" height="36" alt="A small cat waving"></h3>
 
 <p align="center">
   <b>Avaloq &amp; PL/SQL developer</b><br>
@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://fogforge.app"><img width="440" src="assets/fog-tools.svg" alt="A cartoon character in the fog: a compass finds the bearing, the character takes notes, and a chat message gets translated"></a>
+  <a href="https://fogforge.app"><img width="440" src="assets/fog-tools.svg" alt="A cartoon character in the fog: a compass finds the bearing, the character takes notes in a notebook, and a chat message gets translated"></a>
 </p>
 
 <p align="center">
