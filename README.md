@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://fogforge.app"><img width="440" src="assets/fog-tools.svg" alt="A cartoon character in the fog: a compass finds the bearing, and a chat message gets translated"></a>
+  <a href="https://fogforge.app"><img width="500" src="assets/fog-tools.svg" alt="A cartoon character in the fog: a pen writes a note, a compass finds the bearing, and a chat message gets translated"></a>
 </p>
 
 <p align="center">
