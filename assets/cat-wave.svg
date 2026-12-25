@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-7 -9 128 154" width="128" height="154" role="img" aria-label="A small black anime cat with a traffic cone on its head, waving">
+<style>
+.paw{transform-origin:78px 122px;animation:w 3.2s infinite ease-in-out}
+@keyframes w{0%,55%,100%{transform:rotate(0)}8%,24%,40%{transform:rotate(20deg)}16%,32%,48%{transform:rotate(-12deg)}}
+.head{transform-origin:56px 94px;animation:h 3.2s infinite ease-in-out}
+@keyframes h{0%,60%,100%{transform:none}12%,45%{transform:rotate(-4deg)}}
+.cone{transform-origin:56px 40px;animation:k 3.2s infinite ease-in-out}
+@keyframes k{0%,62%,100%{transform:rotate(5deg)}10%{transform:rotate(9deg)}26%{transform:rotate(1deg)}42%{transform:rotate(8deg)}}
+.tail{transform-origin:30px 138px;animation:t 3.2s infinite ease-in-out}
+@keyframes t{50%{transform:rotate(-9deg)}}
+.open{animation:o 6.4s infinite step-end}.happy{opacity:0;animation:c 6.4s infinite step-end}
+@keyframes o{0%,28%,100%{opacity:1}6%{opacity:0}}
+@keyframes c{0%,28%,100%{opacity:0}6%{opacity:1}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important}}
+</style>
+<defs><linearGradient id="ir" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#e98a00"/><stop offset=".55" stop-color="#ffc40a"/><stop offset="1" stop-color="#ffe95c"/></linearGradient>
+<linearGradient id="co"><stop stop-color="#ff8a3c"/><stop offset=".55" stop-color="#ff6512"/><stop offset="1" stop-color="#d94a00"/></linearGradient>
+<linearGradient id="fu" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#34333d"/><stop offset="1" stop-color="#1f1e26"/></linearGradient></defs>
+<g class="tail" fill="none" stroke-linecap="round"><path d="M30 138Q8 138 9 116Q9.500 108 5 104" stroke="#8d97a6" stroke-width="13"/><path d="M30 138Q8 138 9 116Q9.500 108 5 104" stroke="#25242c" stroke-width="9.500"/></g>
+<path d="M36 90Q25 106 25 145H87Q88 108 76 90Z" fill="#25242c" stroke="#8d97a6" stroke-width="2"/>
+<path d="M48 100L52 106L56 102L60 108L64 101" fill="none" stroke="#4d4c59" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M56 118V145" stroke="#4d4c59" stroke-width="1.800"/>
+<g class="paw"><path d="M78 122L97 92" stroke="#8d97a6" stroke-width="20" stroke-linecap="round"/><circle cx="99" cy="88" r="12.500" fill="#8d97a6"/><path d="M78 122L97 92" stroke="#25242c" stroke-width="16" stroke-linecap="round"/><circle cx="99" cy="88" r="10.500" fill="#302f39"/><ellipse cx="99" cy="91" rx="4.400" ry="3.600" fill="#ff9db0"/><g fill="#ff9db0"><circle cx="92.500" cy="85.500" r="1.900"/><circle cx="97" cy="82" r="1.900"/><circle cx="102.200" cy="82" r="1.900"/><circle cx="106" cy="86" r="1.900"/></g></g>
+<g class="head"><path d="M20 62Q16 40 20 24Q22 17 28 21L44 37Q56 33.500 68 37L84 21Q90 17 92 24Q96 40 92 62L99 68L93 69.500L98 76L91 76.500Q82 95 56 95Q30 95 21 76.500L14 76L19 69.500L13 68Z" fill="url(#fu)" stroke="#8d97a6" stroke-width="2" stroke-linejoin="round"/>
+<path d="M25 43Q23.500 31 26 26.500Q32 30 37.500 38L33 38L32 43L29 40Z" fill="#ffab7a"/><path d="M87 43Q88.500 31 86 26.500Q80 30 74.500 38L79 38L80 43L83 40Z" fill="#ffab7a"/>
+<g fill="#ff8fa3" opacity=".55"><ellipse cx="26.500" cy="80" rx="5" ry="2.800"/><ellipse cx="85.500" cy="80" rx="5" ry="2.800"/></g>
+<g class="open"><g transform="translate(38 68) scale(.74) translate(-38 -67)"><ellipse cx="38" cy="66" rx="11.500" ry="12.500" fill="#0b0b0f"/><ellipse cx="38" cy="67" rx="10" ry="11" fill="url(#ir)"/><ellipse cx="38" cy="66.500" rx="6" ry="8" fill="#0b0b0f"/><ellipse cx="34.4" cy="61" rx="3.600" ry="4.200" fill="#fff"/><circle cx="42.2" cy="72" r="2" fill="#fff"/><path d="M31.5 73.500Q38 79.500 44.5 73.500" fill="none" stroke="#fff6b0" stroke-width="1.600" stroke-linecap="round" opacity=".8"/></g><g transform="translate(74 68) scale(.74) translate(-74 -67)"><ellipse cx="74" cy="66" rx="11.500" ry="12.500" fill="#0b0b0f"/><ellipse cx="74" cy="67" rx="10" ry="11" fill="url(#ir)"/><ellipse cx="74" cy="66.500" rx="6" ry="8" fill="#0b0b0f"/><ellipse cx="70.4" cy="61" rx="3.600" ry="4.200" fill="#fff"/><circle cx="78.2" cy="72" r="2" fill="#fff"/><path d="M67.5 73.500Q74 79.500 80.5 73.500" fill="none" stroke="#fff6b0" stroke-width="1.600" stroke-linecap="round" opacity=".8"/></g></g>
+<path class="happy" d="M30.500 71Q38 60.500 45.500 71M66.500 71Q74 60.500 81.500 71" fill="none" stroke="#ffc40a" stroke-width="3.400" stroke-linecap="round"/>
+<path d="M53.200 77.500H58.800Q58 81 56 81.200Q54 81 53.200 77.500Z" fill="#ff9db0"/><path d="M53.500 85.500Q56 91.500 58.500 85.500Z" fill="#ff7d93"/><path d="M48.500 83.500Q52.500 87.500 56 83.200Q59.500 87.500 63.500 83.500" fill="none" stroke="#dfe4ea" stroke-width="1.900" stroke-linecap="round"/>
+<path d="M22 84L8 87M23 88L11 94M90 84L104 87M89 88L101 94" stroke="#aab3bf" stroke-width="1.300" stroke-linecap="round"/>
+<g class="cone"><path d="M53-4Q56-7 59-4L70.500 36H41.500Z" fill="url(#co)" stroke="#a83800" stroke-width="1.500" stroke-linejoin="round"/>
+<path d="M49.800 7H62.200L64.500 15H47.500Z" fill="#fff"/><path d="M45.300 22.500H66.700L68.800 30H43.200Z" fill="#fff"/><path d="M59 7H62.200L64.500 15H60.500ZM62 22.500H66.700L68.800 30H63.300Z" fill="#cfd8e3"/>
+<rect x="34" y="35" width="44" height="7.500" rx="3" fill="#ff6512" stroke="#a83800" stroke-width="1.500"/><path d="M38 37.200H62" stroke="#ffb27d" stroke-width="1.600" stroke-linecap="round"/></g></g>
+</svg>
