@@ -14,7 +14,7 @@
 </p>
 
 <p align="center">
-  <a href="https://fogforge.app"><img width="600" src="assets/fog-comic.gif" alt="Comic: a survivor is lost in the fog, Fog Scout brings the map, a hooded figure says hello in Russian and Fog Translate translates it"></a>
+  <a href="https://fogforge.app"><img width="440" src="assets/fog-tools.svg" alt="A cartoon character in the fog: a compass finds the bearing, and a chat message gets translated"></a>
 </p>
 
 <p align="center">
