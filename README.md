@@ -28,7 +28,7 @@
 </p>
 
 <p align="center">
-  <sub><b>Transparency:</b> I use AI to work more efficiently. The final review and the decision to release are always made by a human.</sub>
+  <sub><b>Transparency:</b> I use AI to work more efficiently. The base code is always written by a human, and a human reviews the work at every stage, from the first changes to the final check and release.</sub>
 </p>
 
 <p align="center">
