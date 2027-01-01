@@ -28,5 +28,9 @@
 </p>
 
 <p align="center">
+  <sub><b>Transparency:</b> I use AI to work more efficiently. The final review and the decision to release are always made by a human.</sub>
+</p>
+
+<p align="center">
   <a href="https://discord.com/users/1179512486270095392"><picture><source media="(prefers-color-scheme: light)" srcset="assets/links/discord-light.svg"><img src="assets/links/discord.svg" alt="senisin on Discord"></picture></a><img src="https://komarev.com/ghpvc/?username=senisinx" width="0" height="0" alt="">
 </p>
